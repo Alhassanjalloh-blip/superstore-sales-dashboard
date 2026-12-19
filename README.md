@@ -12,7 +12,7 @@ Power BI dashboard made with the Superstore dataset from Kaggle.
 
 ## Screenshots
 
-![Sales Overview](Sales-overview%20.png)
+![Sales Overview](sale-overview.png.png)
 
 ![Products](product.png)
 
